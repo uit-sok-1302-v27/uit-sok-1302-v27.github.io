@@ -33,7 +33,7 @@ Denne videoen går dypere inn i Cournot-modellen og gir en bedre forståelse av 
 
 Videoen forklarer Bertrand-modellen der bedrifter konkurrerer i pris, og viser hvorfor prisen kan presses ned mot marginalkostnad.
 
-[Hotellings](https://www.youtube.com/watch?v=THVrl_2Mu1A&t=316s)
+[Hotelling-modellen](https://www.youtube.com/watch?v=THVrl_2Mu1A&t=316s)
 
 Denne videoen forklarer mekanismen bak priskonkurranse og hvorfor små prisforskjeller gir sterke insentiver til å underby konkurrenten.
 
@@ -41,13 +41,10 @@ Denne videoen forklarer mekanismen bak priskonkurranse og hvorfor små prisforsk
 
 Videoen forklarer Hotelling-modellen og viser hvordan bedrifter konkurrerer gjennom lokalisering og produktdifferensiering.
 
-[Second Price Auksjon](https://www.youtube.com/watch?v=VUN-k_nfDts&t=1s)
+[Andreprisauksjon](https://www.youtube.com/watch?v=VUN-k_nfDts&t=1s)
 
 Videoen ser på andrepris auksjoner og forklarer intuisjonen rundt den. 
 
-## Forlesningslides
+## Forelesningsmateriell
 
-[Forelesning del 1](https://uit.instructure.com/courses/41522/files/folder/Forelesninger?preview=4039857)
-[Forelesning del 2 power point](https://uit.instructure.com/courses/41522/files/folder/Forelesninger?preview=4048016)
-[Forelesning del 2 pdf](https://uit.instructure.com/courses/41522/files/folder/Forelesninger?preview=4048264)
-
+Oppdaterte ressurser for våren 2027 kommer i [Canvas](https://uit.instructure.com/).
