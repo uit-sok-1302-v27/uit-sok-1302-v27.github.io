@@ -2,46 +2,74 @@
 
 # Kapittel 2: Nash-likevekt – teori
 
-Dette kapittelet introduserer den sentrale modellen for strategisk samhandling: strategiske spill, og det viktigste løsningsbegrepet i spillteori, Nash-likevekt. Kapittelet viser hvordan strategiske situasjoner kan representeres formelt ved hjelp av spill i normalform, og hvordan aktørenes insentiver avhenger av andres valg. Gjennom klassiske eksempler som fangens dilemma, stag hunt, coordination games og matching pennies illustreres ulike typer konflikter og samarbeidsproblemer, samt hvordan Nash-likevekt fanger stabile utfall der ingen enkeltaktør har insentiv til å avvike. Kapittelet gir dermed et analytisk rammeverk for å forstå når samarbeid bryter sammen, hvorfor dårlige utfall kan være stabile, og hvordan flere likevekter kan eksistere samtidig i samme spill.
+Dette kapittelet introduserer strategiske spill i normalform, dominans, beste respons og Nash-likevekt. Vi bruker klassiske spill til å analysere samarbeid, konflikt og koordinering, og undersøker hvorfor individuelt rasjonelle valg ikke nødvendigvis gir samfunnsmessig ønskelige utfall.
 
 ## Dette skal du kunne etter kapittelet
 
-- Forklare hva et strategisk spill er og hvordan det representeres i normalform
-- Forklare hva som menes med en Nash-likevekt
-- Finne Nash-likevekter i enkle spill
-- Analysere klassiske spill som fangens dilemma, stag hunt, koordinasjonsspill og matching pennies
-- Bruke begrepene beste respons og dominante/dominerte strategier
-- Forklare hvorfor noen spill har én, flere eller ingen Nash-likevekter
-- Forstå forskjellen mellom stabile likevekter og samfunnsmessig ønskelige utfall
+- Representere et strategisk spill i normalform og tolke nytten i en spillmatrise.
+- Skille mellom strengt og svakt dominerende og dominerte strategier.
+- Bruke iterativ eliminasjon av strengt dominerte strategier og forklare hvorfor svak dominans krever forsiktighet.
+- Identifisere alle beste responser og Nash-likevekter i rene strategier.
+- Forklare hvorfor noen spill har én, flere eller ingen rene Nash-likevekter.
+- Analysere fangens dilemma, hjortejaktspillet (stag hunt), chicken og matching pennies.
+- Skille mellom Nash-likevekt og Pareto-effektivitet.
 
+## Lesning
+
+Osborne, kapittel 2. Kompendiets kapittel om normalform, dominans og Nash-likevekt er under utvikling. Se [pensumoversikten](../pensum.html).
 
 ## Videoressurser
 
 [Fangens dilemma – samarbeid og konflikt](https://www.youtube.com/watch?v=DanTKx1FLY8&list=PLKI1h_nAkaQoDzI4xDIXzx6U2ergFmedo&index=2)
 
-Videoen forklarer fangens dilemma som et grunnleggende eksempel på et strategisk spill der individuell rasjonalitet leder til et kollektivt dårlig utfall, og viser hvorfor samarbeid kan bryte sammen selv når det er gjensidig ønskelig.
+Hvorfor kan samarbeid bryte sammen selv når det er gjensidig ønskelig?
 
 [Iterativ eliminasjon av dominerte strategier](https://www.youtube.com/watch?v=O8T9spKHVWQ&list=PLKI1h_nAkaQoDzI4xDIXzx6U2ergFmedo&index=3)
 
-Denne videoen viser hvordan man kan forenkle et spill ved systematisk å fjerne strategier som aldri er rasjonelle å spille, og hvordan dette kan bidra til å finne eller avgrense likevekter.
+Hvordan kan vi forenkle spill ved å eliminere strengt dominerte strategier?
 
-[Stag hunt – koordinasjon og risiko](https://www.youtube.com/watch?v=stzPcqmyhI4&list=PLKI1h_nAkaQoDzI4xDIXzx6U2ergFmedo&index=4)
+[Stag hunt – koordinering og risiko](https://www.youtube.com/watch?v=stzPcqmyhI4&list=PLKI1h_nAkaQoDzI4xDIXzx6U2ergFmedo&index=4)
 
-Videoen forklarer stag hunt-spillet og illustrerer hvordan strategiske situasjoner kan ha flere Nash-likevekter, der noen er bedre for alle, men samtidig mer risikable å oppnå.
+Hvorfor kan det være risikabelt å velge en strategi som gir et bedre felles utfall hvis vi koordinerer oss?
 
 [Nash-likevekt – stabile utfall i strategiske spill](https://www.youtube.com/watch?v=5TcYV6CZ7mI&list=PLKI1h_nAkaQoDzI4xDIXzx6U2ergFmedo&index=5)
 
-Denne videoen gir en intuitiv forklaring av Nash-likevekt som et stabilt utfall der ingen aktør har insentiv til å avvike ensidig, og knytter begrepet til konkrete spill-eksempler.
+Hvordan finner vi strategiprofiler der ingen har insentiv til å avvike ensidig?
 
 [Beste respons – hvordan spillere tenker strategisk](https://www.youtube.com/watch?v=VuDutyTs_r8&list=PLKI1h_nAkaQoDzI4xDIXzx6U2ergFmedo&index=6)
 
-Videoen introduserer begrepet beste respons og viser hvordan Nash-likevekter kan identifiseres ved å analysere spillernes optimale valg gitt andres handlinger.
+Hvordan identifiserer vi optimale valg gitt motpartens handlinger?
 
 [Svakt dominerte strategier og rasjonell atferd](https://www.youtube.com/watch?v=OlV190noZOw&list=PLKI1h_nAkaQoDzI4xDIXzx6U2ergFmedo&index=13)
 
-Denne videoen diskuterer forskjellen mellom strengt og svakt dominerte strategier, og forklarer hvorfor eliminering av svakt dominerte strategier krever større forsiktighet i analysen.
+Hvorfor kan vi miste Nash-likevekter ved å eliminere svakt dominerte strategier?
 
+### Tilleggsressurser på engelsk
 
+Frivillige forelesninger fra Ben Polak, Yale University:
+
+- [Iterative Deletion and the Median-Voter Theorem](https://oyc.yale.edu/economics/econ-159/lecture-3) – iterativ eliminasjon og en anvendelse på politiske partiers posisjonering.
+- [Best Responses in Soccer and Business Partnerships](https://oyc.yale.edu/economics/econ-159/lecture-4) – beste respons med eksempler fra sport og samarbeid.
+- [Nash Equilibrium: Bad Fashion and Bank Runs](https://oyc.yale.edu/economics/econ-159/lecture-5) – koordinering, flere likevekter og økonomiske anvendelser.
+
+## Egenøving – finn likevektene
+
+To aktører velger mellom to måter å samarbeide på. I hver celle er det første tallet radspillerens nytte, og det andre kolonnespillerens nytte.
+
+| Rad / Kolonne | X | Y |
+|---|---:|---:|
+| A | (5, 4) | (1, 2) |
+| B | (3, 1) | (4, 5) |
+
+1. Finn beste respons for radspilleren på X og Y.
+2. Finn beste respons for kolonnespilleren på A og B.
+3. Finn alle rene Nash-likevekter. Har noen spiller en dominerende strategi?
+4. Kan vi konkludere med at den ene likevekten er Pareto-bedre enn den andre?
+
+<details>
+<summary>Vis løsningsforslag</summary>
+<p>Radspillerens beste respons er A mot X og B mot Y. Kolonnespillerens beste respons er X mot A og Y mot B. De to rene Nash-likevektene er (A, X) og (B, Y). Ingen har en dominerende strategi. Radspilleren foretrekker (A, X), mens kolonnespilleren foretrekker (B, Y); ingen av likevektene er Pareto-bedre enn den andre.</p>
+</details>
 
 ## Podkast
 
