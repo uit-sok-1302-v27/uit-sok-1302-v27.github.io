@@ -1,37 +1,31 @@
-{% include navbar.html %}{% include top-box.html %}
-# Undervisningsplan  
+{% include navbar.html %}
+{% include top-box.html %}
 
+# Undervisningsplan – våren 2027
 
-**Ved avvik fra andre timeplaner ta kontakt med fagansvarlig**
+Underviser: Johan Birkelund.
 
-Siden dette emnet ikke har vært undervist før kan det komme endringer i hvor mange forelesninger som dedikeres til et kapittel. 
+Det planlegges tre fysiske samlinger, eventuelt supplert med nettundervisning. Planen er foreløpig; datoer, klokkeslett og lokaler kommer når undervisningsopplegget er avklart.
 
-Undervisere:
-Eirik Eriksen Heen (EEH)
-Chris Rune Andersen (CRA)
+| Undervisning | Tid og sted | Tema |
+|---|---|---|
+| Samling 1 | Kommer | Strategiske spill (foreløpig) |
+| Samling 2 | Kommer | Blandede strategier og dynamiske spill (foreløpig) |
+| Samling 3 | Kommer | Anvendt spillteori (foreløpig) |
+| Eventuell nettundervisning | Avklares | Avklares |
 
-## Eksempel på tabell for forelesningsplan
+Se også [UiTs timeplan for SOK-1302](https://tp.educloud.no/uit/app/schedule?course=SOK-1302%C2%A41&filterOpen=true&pastWeeks=false&scheduleType=course&semester=27v&summary=true&tab=calendar).
 
-| Type | Tid                    | Sted        | Tema                | Underviser |
-|------|------------------------|-------------|---------------------|------------|
-| F01  | 28.jan  12:15 - 14:00  | UB 132 Aud  | [Kap 1: Introduksjon](kapittler/kap_01.md) | EEH        |
-| F02  | 04.feb  12:15 - 14:00  | UB 132 Aud  | [Kap 2: Simultane spill](kapittler/kap_02.md) | EEH        |
-| F03  | 11.feb  12:15 - 14:00  | UB 132 Aud  | [Kap 2: Simultane spill](kapittler/kap_02.md) | EEH        |
-| F04  | 18.feb  12:15 - 14:00  | UB 132 Aud  | [Kap 4: Blandede strategier](kapittler/kap_04.md) | EEH        |
-| F05  | 25.feb  12:15 - 14:00  | UB 132 Aud  | [Kap 5: Sekvensielle spill](kapittler/kap_05.md) | EEH        |
-| S01  | 02.mar  10:15 - 12:00  | HHT 02.218  | Kap 2 & 4: Seminar gruppe 1 | CRA        |
-| S01  | 03.mar  14:15 - 16:00  | HHT 02.119  | Kap 2 & 4: Seminar gruppe 2 | CRA        |
-| F06  | 04.mar  12:15 - 14:00  | UB 132 Aud  | [Kap 14: Gjentatte spill](kapittler/kap_14.md) | EEH        |
-| F07  | 11.mar  12:15 - 14:00  | UB 132 Aud  | [Kap 3: Markeder (Simultan)](kapittler/kap_03.md) | CRA        |
-| F08  | 18.mar  12:15 - 14:00  | UB 132 Aud  | [Kap 3: Markeder (Simultan)](kapittler/kap_03.md)  [Kap 6: Markeder (Sekvensiell)](kapittler/kap_06.md)| EEH        |
-| S02  | 23.mar  10:15 - 12:00  | HHT 02.218  | Kap 5 & 14: Seminar gruppe 1 | CRA        |
-| S02  | 23.mar  14:15 - 16:00  | HHT 02.216  | Kap 5 & 14: Seminar gruppe 2 | CRA        |
-| F09  | 15.apr  12:15 - 14:00  | UB 132 Aud  | Gjennomgang av arbeidskrav | EEH        |
-| S03  | 20.apr  10:15 - 12:00  | HHT 02.218  | Kap 3 & 6: Seminar gruppe 1 | CRA        |
-| S03  | 21.apr  14:15 - 16:00  | HHT 02.119  | Kap 3 & 6: Seminar gruppe 2 | CRA        |
-| F10  | 29.apr  12:15 - 14:00  | UB 132 Aud  | [Oppsummeringsforelesning](https://uit.instructure.com/courses/41522/files/folder/Forelesninger?preview=4101098) | EEH       |
-| S04  | 18.mai  10:15 - 14:00  | DT-Lab 02.119| [Eksamens regnetrening](https://uit.instructure.com/courses/41522/files/folder/Eksamen?preview=4119222) | EEH        |
-|   | 20.mai  12:15 - 14:00 |  | **Eksamen** |         |
+## Kapittelressurser
 
+Den foreløpige kapitteloversikten tar utgangspunkt i fjorårets undervisningsmateriell. Ressurser og endelig pensum oppdateres før undervisningen.
 
-
+| Kapittel | Tema |
+|---|---|
+| 1 | [Introduksjon til spillteori](kapittler/kap_01.html) |
+| 2 | [Nash-likevekt – teori](kapittler/kap_02.html) |
+| 3 | [Nash-likevekt – anvendelser](kapittler/kap_03.html) |
+| 4 | [Blandede strategier](kapittler/kap_04.html) |
+| 5 | [Sekvensielle spill og delspillperfekt likevekt](kapittler/kap_05.html) |
+| 6 | [Sekvensielle spill – anvendelser](kapittler/kap_06.html) |
+| 14 | [Gjentatte spill](kapittler/kap_14.html) |
