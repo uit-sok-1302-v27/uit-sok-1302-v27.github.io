@@ -17,14 +17,12 @@ Dette kapittelet gir konkrete illustrasjoner av sekvensielle spill med perfekt i
 
 ## Videoressurser
 
+Kommer.
 
-## Podcast
+## Podkast
 
+Oppdaterte ressurser for våren 2027 kommer i [Canvas](https://uit.instructure.com/).
 
+## Forelesningsmateriell
 
-## Forlesningslides
-
-
-
-
-
+Oppdaterte ressurser for våren 2027 kommer i [Canvas](https://uit.instructure.com/).
