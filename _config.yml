@@ -1,34 +1,31 @@
+# Innstillinger: boks på toppen av siden
+name: SOK-1302 Spillteori
+semester: Vår 2027
+image: /tema.jpg
+webadresse: https://uit.no/utdanning/aktivt/emne/SOK-1302
+lang: nb-NO
+url: https://uit-sok-1302-v27.github.io
 
-#----------Instillinger: Boks på toppen av side----------------------------------------------------------------------
-name: Sok-1302 Spillteori og programmering #Emnetittel
-semester: Vår 2026 
-image: tema.jpg
-
-
-
-
-#--------------Avanserte instillinger---------------------------------------------------------------------
+# Avanserte innstillinger
 topbox-farge: 00617f
-
-contentbox-farge: ffff;
+contentbox-farge: ffffff
 contentbox-skygge: 0px 0px 100px 0px rgba(50, 50, 50, 1)
-
-bakgrunn: ./assets/img/bakgrunn.jpg
-bakgrunn-farge: 
-
-#Farge tekst
-primaerfarge: 007396 #Farge overskrifter
-sekundaerfarge: #Farge generell tekst
-linkfarge: f2a900 #Farge linker
-
-uitlogo: ./assets/img/uit.png
-#Skal stå tom
+bakgrunn: /assets/img/bakgrunn.jpg
+bakgrunn-farge: ffffff
+primaerfarge: 007396
+sekundaerfarge: 24292f
+linkfarge: '875b00'
+uitlogo: /assets/img/uit.png
 title: ''
 
-
-
-#-------------IKKE SLETT---------------------------------------------------------------------
 theme: jekyll-theme-primer
 markdown: kramdown
 kramdown:
    auto_ids: true
+
+exclude:
+  - changes.md
+  - readme_en.md
+  - readme_no.md
+  - test.html
+  - forelesning
