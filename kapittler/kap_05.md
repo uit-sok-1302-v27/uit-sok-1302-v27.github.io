@@ -29,15 +29,10 @@ Denne videoen forklarer baklengs induksjon som et metodeverktøy for å analyser
 
 Videoen introduserer begrepet delspillperfekt likevekt og forklarer hvorfor dette er et strengere og mer treffende likevektsbegrep enn Nash-likevekt i sekvensielle spill.
 
-## Podcast
+## Podkast
 
+Oppdaterte ressurser for våren 2027 kommer i [Canvas](https://uit.instructure.com/).
 
+## Forelesningsmateriell
 
-## Forlesningslides
-
-[Forelesning kapittel 5](https://uit.instructure.com/courses/41522/files/folder/Forelesninger?preview=4025422)
-
-
-
-
-
+Oppdaterte ressurser for våren 2027 kommer i [Canvas](https://uit.instructure.com/).
