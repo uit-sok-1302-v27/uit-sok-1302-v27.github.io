@@ -1,3 +1,7 @@
+---
+layout: default
+permalink: /forelesningsplan.html
+---
 {% include navbar.html %}
 {% include top-box.html %}
 
