@@ -45,8 +45,6 @@ Videoen forklarer grim trigger-strategien, hvor spillerne samarbeider så lenge 
 Denne videoen introduserer folk theorem, et sentralt resultat i teorien om gjentatte spill. Resultatet viser at mange ulike utfall kan opprettholdes som likevekter når spillet gjentas mange ganger og spillerne bryr seg tilstrekkelig om fremtidige gevinster.
 
 
-## Forlesningslides
+## Forelesningsmateriell
 
-[Forelesning slides](https://uit.instructure.com/courses/41522/files/folder/Forelesninger?preview=4032613)
-
-
+Oppdaterte ressurser for våren 2027 kommer i [Canvas](https://uit.instructure.com/).
