@@ -1,7 +1,8 @@
-<div id="mySidenav" class="sidenav">
-
+<nav id="mySidenav" class="sidenav" aria-label="Emnemeny">
   <a href="https://uit-econ.github.io/">Hovedside bachelor</a>
-  <a href="index.html" target="blank">Hjem</a>
-  <a href="forelesningsplan.html">Forelesningsplan</a>
-  <a href="innleveringer.html">Innleveringer</a>
-</div>
+  <a href="{{ '/' | relative_url }}">Hjem</a>
+  <a href="{{ '/forelesningsplan.html' | relative_url }}">Undervisningsplan</a>
+  <a href="{{ '/innleveringer.html' | relative_url }}">Arbeidskrav</a>
+  <a href="{{ '/Eksamen.html' | relative_url }}">Eksamen</a>
+  <a href="{{ site.webadresse }}">Emnebeskrivelse ved UiT</a>
+</nav>
