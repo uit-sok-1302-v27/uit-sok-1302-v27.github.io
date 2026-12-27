@@ -1,14 +1,8 @@
-{% include navbar.html %}{% include top-box.html %}
-# SOK-1302 Kurs    
+{% include navbar.html %}
+{% include top-box.html %}
 
-Siden emnet har så mange studenter blir det gjennomført 2 seminarer per tema.
+# Seminarer og oppgaver – våren 2027
 
-## Seminarplan   
+Organiseringen av seminarer og oppgavetrening avklares som en del av undervisningsplanen. Informasjon og oppgaver publiseres fortløpende.
 
-
-|Uke | Seminarnr. | Tema                        |  Oppgaver og ressurser  |
-|----|------------|-----------------------------|-------------------------|
-| 10  | 2-3 mars          | Normalform spill    | kommer                  |
-| 13  | 23-24 mars          | Marked og sekvensieller spill                       | kommer                  |
-| 17  | 20-21 apris          | Gjentatte spill                           | kommer                  |
-
+Se [undervisningsplanen](forelesningsplan.html) og [Canvas](https://uit.instructure.com/).
