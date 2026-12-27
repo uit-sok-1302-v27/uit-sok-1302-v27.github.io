@@ -16,14 +16,16 @@ Eksamensdato, tillatte hjelpemidler, formelark og praktisk gjennomføring blir o
 
 | Semester | Oppgavesett | Løsningsforslag |
 |---|---|---|
-| Våren 2026 | [Ordinær eksamen, 20. mai 2026 (PDF)](eksamensarkiv/sok-1302-eksamen-2026-vaar.pdf) | Kommer |
-| Høsten 2026 | [Kontinuasjonseksamen, 16. september 2026 (PDF)](eksamensarkiv/sok-1302-eksamen-2026-konte.pdf) | Kommer |
+| Våren 2026 | [Ordinær eksamen, 20. mai 2026 (PDF)](eksamensarkiv/sok-1302-eksamen-2026-vaar.pdf) | [Løsningsforslag](eksamensarkiv/losningsforslag-2026-vaar.html) |
+| Høsten 2026 | [Kontinuasjonseksamen, 16. september 2026 (PDF)](eksamensarkiv/sok-1302-eksamen-2026-konte.pdf) | [Løsningsforslag](eksamensarkiv/losningsforslag-2026-konte.html) |
+
+Løsningsforslagene er studentrettede gjennomganger med begrunnelse, fremgangsmåte og intuisjon. De er ikke nye formelle sensorveiledninger.
 
 Dette er tidligere eksamener, ikke informasjon om eksamen i 2027. Forsidene med kontaktopplysninger er utelatt; oppgaver, tidligere eksamensinstruksjoner og formelark er beholdt. Årets eksamensform, hjelpemidler og pensumavgrensning må alltid kontrolleres mot årets informasjon.
 
 ## Eksamensforberedende øving
 
-- [Prøveeksamen fra 2026 (PDF)](eksamensarkiv/sok-1302-proveeksamen-2026.pdf) – et samlet øvingssett uten fasit.
+- [Prøveeksamen fra 2026 (PDF)](eksamensarkiv/sok-1302-proveeksamen-2026.pdf) – et samlet øvingssett. [Løsningsforslag](eksamensarkiv/losningsforslag-proveeksamen-2026.html).
 - [Eksamensforberedende oppgavesett (PDF)](eksamensarkiv/sok-1302-eksamensforberedende-oppgaver.pdf) – et større sett med prioriterte seminaroppgaver (A), viktige øvingsoppgaver (B) og ekstra trening (C).
 
 ### Oppgaver etter pensumdel
