@@ -26,7 +26,7 @@ Dette er tidligere eksamener, ikke informasjon om eksamen i 2027. Forsidene med 
 ## Eksamensforberedende øving
 
 - [Prøveeksamen fra 2026 (PDF)](eksamensarkiv/sok-1302-proveeksamen-2026.pdf) – et samlet øvingssett. [Løsningsforslag](eksamensarkiv/losningsforslag-proveeksamen-2026.html).
-- [Eksamensforberedende oppgavesett (PDF)](eksamensarkiv/sok-1302-eksamensforberedende-oppgaver.pdf) – et større sett med prioriterte seminaroppgaver (A), viktige øvingsoppgaver (B) og ekstra trening (C).
+- [Eksamensforberedende oppgavesett (PDF)](eksamensarkiv/sok-1302-eksamensforberedende-oppgaver.pdf) – et større sett med prioriterte seminaroppgaver (A), viktige øvingsoppgaver (B) og ekstra trening (C). [Løsningsforslag til alle 61 oppgaver](eksamensarkiv/losningsforslag-eksamensforberedende-oppgaver.html).
 
 ### Oppgaver etter pensumdel
 
