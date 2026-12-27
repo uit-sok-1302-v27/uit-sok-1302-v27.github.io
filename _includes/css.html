@@ -29,7 +29,7 @@
     position: absolute;
     top: 0;        /* Position at the top of the viewport */
     left: 0;       /* Start positioning from the very left */
-    width: 100vw;  /* 100% of the viewport width */
+    width: 100%;  /* Avoid horizontal scrolling caused by scrollbar width */
     height: 150px;
     background: black;
     
@@ -161,8 +161,8 @@ h6{
 
 
 }
-@media (max-width: 1100px) {
-  .sidenav { position: static; height: auto; width: auto; transform: none; padding: 0; margin-top: 130px; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+@media (max-width: 1450px) {
+  .sidenav { position: static; height: auto; width: auto; transform: none; padding: 0; margin-top: 100px; display: flex; flex-wrap: wrap; gap: 4px 12px; }
   .sidenav a { padding: 4px 0; text-align: left; }
   #content-box { padding: 20px; }
   #top-box { width: 100%; }
