@@ -26,3 +26,12 @@ Oppdaterte ressurser for våren 2027 kommer i [Canvas](https://uit.instructure.c
 ## Forelesningsmateriell
 
 Oppdaterte ressurser for våren 2027 kommer i [Canvas](https://uit.instructure.com/).
+
+
+## Stackelberg: fra beste respons til bindende kvantumsvalg
+
+I [den interaktive markedsmodellen i kapittel 3](kap_03.html) bruker vi P = 100 − Q og marginalkostnad 20. Følgerens beste respons er q₂ = maks(0, (80 − q₁)/2). Lederen velger 40, følgeren 20, og markedsprisen blir 40. Lederens profitt er 800 og følgerens 400.
+
+Prøv å beregne følgerens respons hvis lederen velger 10, 30 eller 80. Hvorfor må lederen binde seg til sitt valg? En delspillperfekt likevekt beskriver hele følgerens responsfunksjon, ikke bare handlingen som faktisk observeres i likevekten.
+
+Sammenlign med Cournot, der begge bedrifter velger kvantum samtidig. Intuisjonen er ikke at det alltid lønner seg å handle først, men at timing og troverdige bindinger kan endre spillet.
