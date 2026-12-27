@@ -51,3 +51,24 @@ Oppdaterte ressurser for våren 2027 kommer i [Canvas](https://uit.instructure.c
 ## Forelesningsmateriell
 
 Oppdaterte ressurser for våren 2027 kommer i [Canvas](https://uit.instructure.com/).
+
+
+## Klasseromsspill og egenøving: ultimatumspillet
+
+To spillere skal dele ti poeng. Forslagsstilleren velger likedeling (5, 5) eller skjevdeling (8, 2). Mottakeren observerer forslaget og velger godta eller avslå. Ved avslag får begge null. Vi antar først at høyere egen poengsum alltid er bedre, uavhengig av fordelingen.
+
+1. Tegn spilltreet med to tilbud og to svar på hvert tilbud.
+2. Finn mottakerens beste svar på hvert tilbud. Bruk baklengs induksjon til å finne forslagsstillerens valg.
+3. Skriv mottakerens fullstendige strategi – også hva mottakeren ville gjort etter tilbudet som ikke blir gitt i likevekt.
+4. Spill deretter i par i klasserommet. Hva kan forklare at noen mottakere avslår et positivt tilbud?
+
+<details>
+<summary>Vis løsningsforslag</summary>
+<p>Med de oppgitte nytteverdiene vil mottakeren godta begge tilbud. Forslagsstilleren forutser dette og velger skjevdeling. Den delspillperfekte likevekten er (skjevdeling, godta ved begge tilbud). Dersom mottakeren verdsetter rettferdighet eller har andre preferanser enn egen poengsum, kan prediksjonen endre seg. Vi må skille mellom modellen og faktisk atferd.</p>
+</details>
+
+Se også den frivillige forelesningen [Backward Induction: Ultimatums and Bargaining](https://oyc.yale.edu/economics/econ-159/lecture-17) fra Open Yale Courses.
+
+## Neste tema
+
+I [kapittel 14 om gjentatte spill](kap_14.html) undersøker vi hvordan troverdige trusler om fremtidige reaksjoner kan støtte samarbeid over tid.
