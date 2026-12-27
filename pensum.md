@@ -9,6 +9,8 @@ permalink: /pensum.html
 
 **Foreløpig faglig struktur.** Endelige pensumavgrensninger og undervisningsplan kommer. Emnet tar utgangspunkt i Martin J. Osborne, *An Introduction to Game Theory*, kapittel 1–6 og 14. [Kapittel 1–6 er tilgjengelige hos forfatteren](https://www.economics.utoronto.ca/osborne/igt/index.html).
 
+Kompendiet vil gi en sammenhengende fremstilling av fagstoffet. Kursnettstedet samler kapittelressurser, videoer, eksterne lesetekster, aktiviteter og øvelser til samme temaer.
+
 ## Del 1 – Grunnleggende spillteori
 
 - Strategiske spill: spillere, strategier og nytte.
@@ -22,9 +24,11 @@ Lesning: Osborne kapittel 1–2 og relevante deler av kapittel 3. Se [kapittelre
 
 - Blandede strategier, forventet nytte og indifferensbetingelser.
 - Sekvensielle spill, spilltrær og baklengs induksjon.
-- Delspillperfekt Nash-likevekt, troverdige trusler og gjentatte spill.
+- Delspillperfekt Nash-likevekt.
+- Troverdige og ikke-troverdige trusler og løfter; strategiske bindinger (commitment).
+- Gjentatte spill, omdømme og insentiver til samarbeid.
 
-Lesning: Osborne kapittel 4–5 og relevante deler av kapittel 14.
+Lesning: Osborne kapittel 4–5 og relevante deler av kapittel 14. Se [sekvensielle spill og troverdighet](kapittler/kap_05.html) for videoer og tilleggsressurser.
 
 ## Del 3 – Markeder og økonomiske anvendelser
 
