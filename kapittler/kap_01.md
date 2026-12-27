@@ -24,11 +24,10 @@ Denne videoen gir en grunnleggende introduksjon til spillteori ved å forklare h
 
 Denne SciShow-episoden setter spillteori inn i en bredere kontekst ved å vise eksempler fra virkeligheten der strategisk tenkning påvirker alt fra dyreatferd til økonomiske beslutninger, og forklarer hvorfor slike modeller kan være nyttige for å forstå komplekse valg.
 
-## Podcast
+## Podkast
 
-[KI generert podkast av kapittel 1](https://uit.instructure.com/courses/41522/files/folder/Podcast?preview=3997871)
+Oppdaterte ressurser for våren 2027 kommer i [Canvas](https://uit.instructure.com/).
 
-## Forlesningslides
+## Forelesningsmateriell
 
-[Forelesnings](https://uit.instructure.com/courses/41522/files/folder/Forelesninger?preview=3991744)
-
+Oppdaterte ressurser for våren 2027 kommer i [Canvas](https://uit.instructure.com/).
