@@ -43,13 +43,10 @@ Denne videoen diskuterer forskjellen mellom strengt og svakt dominerte strategie
 
 
 
-## Podcast
+## Podkast
 
-[KI generert podkast av kapittel 2](https://uit.instructure.com/courses/41522/files/folder/Podcast?preview=3997871)
+Oppdaterte ressurser for våren 2027 kommer i [Canvas](https://uit.instructure.com/).
 
-## Forlesningslides
+## Forelesningsmateriell
 
-[Forelesning del 1](https://uit.instructure.com/courses/41522/files/folder/Forelesninger?preview=3999626)
-
-[Forelesning del 2](https://uit.instructure.com/courses/41522/files/folder/Forelesninger?preview=4007663)
-
+Oppdaterte ressurser for våren 2027 kommer i [Canvas](https://uit.instructure.com/).
