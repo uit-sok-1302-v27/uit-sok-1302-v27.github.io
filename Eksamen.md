@@ -12,4 +12,36 @@ Eksamensdato, tillatte hjelpemidler, formelark og praktisk gjennomføring blir o
 - [Arbeidskrav og innleveringer](innleveringer.html)
 - [Canvas](https://uit.instructure.com/)
 
-Prøveeksamen, tidligere eksamensoppgaver og treningsoppgaver publiseres når de er klare.
+## Tidligere eksamener
+
+| Semester | Oppgavesett | Løsningsforslag |
+|---|---|---|
+| Våren 2026 | [Ordinær eksamen, 20. mai 2026 (PDF)](eksamensarkiv/sok-1302-eksamen-2026-vaar.pdf) | Kommer |
+| Høsten 2026 | [Kontinuasjonseksamen, 16. september 2026 (PDF)](eksamensarkiv/sok-1302-eksamen-2026-konte.pdf) | Kommer |
+
+Dette er tidligere eksamener, ikke informasjon om eksamen i 2027. Forsidene med kontaktopplysninger er utelatt; oppgaver, tidligere eksamensinstruksjoner og formelark er beholdt. Årets eksamensform, hjelpemidler og pensumavgrensning må alltid kontrolleres mot årets informasjon.
+
+## Eksamensforberedende øving
+
+- [Prøveeksamen fra 2026 (PDF)](eksamensarkiv/sok-1302-proveeksamen-2026.pdf) – et samlet øvingssett uten fasit.
+- [Eksamensforberedende oppgavesett (PDF)](eksamensarkiv/sok-1302-eksamensforberedende-oppgaver.pdf) – et større sett med prioriterte seminaroppgaver (A), viktige øvingsoppgaver (B) og ekstra trening (C).
+
+### Oppgaver etter pensumdel
+
+Bruk denne oversikten underveis i semesteret. Oppgavenumrene i tabellen viser til **problemløsningsdelen** i de tre eksamenssettene. Noen oppgaver dekker flere pensumdeler.
+
+| Pensumdel | Ordinær eksamen 2026 | Kontinuasjon 2026 | Prøveeksamen 2026 | Eksamensforberedende oppgavesett |
+|---|---|---|---|---|
+| Del 1: Grunnleggende spillteori | 3.1 (rene strategier og klassiske spill) | 3.1a (beste responser og rene strategier) | 3.1a–c | Del 1 og normalformoppgavene i del 2 |
+| Del 2: Blandede, sekvensielle og gjentatte spill | 3.1 (blandede strategier) og 3.2 (sekvensielt spill) | 3.1b–d og 3.2 | 3.1d, 3.2 og 3.3 | Oppgavene om blandede strategier i del 2, samt del 3 |
+| Del 3: Markeder og konkurranse | 3.3 (Stackelberg) | 3.3 (Cournot) | 3.4 (Cournot) | Del 4 |
+
+Til slutt kan du bruke del 5 i det eksamensforberedende oppgavesettet til å blande temaene. Flervalgs- og definisjonsoppgavene fra eksamenssettene er nyttige til repetisjon på tvers av pensumdelene.
+
+## Slik trener du til eksamen
+
+1. Løs først oppgaver etter tema. Bruk [pensumoversikten](pensum.html) og kapittelsidene hvis du trenger å repetere.
+2. Vis både oppsett, fremgangsmåte og resultat. Forklar med egne ord hvorfor løsningen er en likevekt og hva de økonomiske resultatene betyr.
+3. Ta en hel tidligere eksamen på tid mot slutten av semesteret, uten å se på løsningsforslag underveis.
+
+Nye øvingsoppgaver og løsningsforslag for våren 2027 legges til etter hvert. Kunnskapstester i Canvas blir tilgjengelige under semesteret.
